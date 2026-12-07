@@ -16,3 +16,7 @@ node_modules/
 __pycache__/
 .venv/
 venv/
+
+# 构建产物与本地 npm 缓存
+dist/
+tmpnpm-cache/
